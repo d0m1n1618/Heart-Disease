@@ -44,14 +44,3 @@ W tym projekcie została uproszczona do klasyfikacji binarnej:
 - `1, 2, 3, 4` -> choroba obecna
 
 To jest najczęściej stosowany wariant dla bazy Cleveland.
-
----
-
-## Szybki start
-
-Po aktywacji venv wystarczy:
-
-```powershell
-pip install -r requirements.txt
-python heart_disease_project.py
-```
